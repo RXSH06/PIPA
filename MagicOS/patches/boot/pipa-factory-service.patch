@@ -1,0 +1,22 @@
+--- HwAdbManager.original.smali
++++ HwAdbManager.patched.smali
+@@ -667,6 +667,7 @@
+     invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+     :try_end_51
+     .catch Landroid/os/RemoteException; {:try_start_3 .. :try_end_51} :catch_4a
++    .catch Ljava/util/NoSuchElementException; {:try_start_3 .. :try_end_51} :catch_6b
+ 
+     return v1
+ 
+@@ -694,6 +695,11 @@
+ 
+     :cond_6a
+     return v1
++
++    :catch_6b
++    move-exception p0
++
++    return v1
+ .end method
+ 
+ .method private static putForUser(Landroid/content/IContentProvider;ILjava/lang/String;Ljava/lang/String;)V

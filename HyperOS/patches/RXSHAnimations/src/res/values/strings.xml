@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RXSH Settings</string>
+    <string name="tile_title">RXSH Settings</string>
+    <string name="tile_summary">Animations, Hyper Island, status bar, assistant and more</string>
+</resources>

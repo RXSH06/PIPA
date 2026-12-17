@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Three iOS-style sliders (tracks + knobs), centered in the 66dp safe zone -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#B3FFFFFF" android:pathData="M34,38.5h40a2.5,2.5 0,0 1,0 5h-40a2.5,2.5 0,0 1,0 -5z" />
+    <path android:fillColor="#B3FFFFFF" android:pathData="M34,51.5h40a2.5,2.5 0,0 1,0 5h-40a2.5,2.5 0,0 1,0 -5z" />
+    <path android:fillColor="#B3FFFFFF" android:pathData="M34,64.5h40a2.5,2.5 0,0 1,0 5h-40a2.5,2.5 0,0 1,0 -5z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M62,41m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M44,54m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M56,67m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+</vector>

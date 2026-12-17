@@ -1,0 +1,20 @@
+--- ActualPreloadAppManager$LoadAllPreloadAppListRunnable.original.smali
++++ ActualPreloadAppManager$LoadAllPreloadAppListRunnable.patched.smali
+@@ -112,6 +112,7 @@
+     invoke-interface {v1, p0, v3, v2}, Lvendor/honor/hardware/hwfactoryinterface/V1_1/IHwFactoryInterface;->oeminfo_Read(IILvendor/honor/hardware/hwfactoryinterface/V1_1/IHwFactoryInterface$oeminfo_ReadCallback;)V
+     :try_end_41
+     .catch Landroid/os/RemoteException; {:try_start_2 .. :try_end_41} :catch_42
++    .catch Ljava/util/NoSuchElementException; {:try_start_2 .. :try_end_41} :catch_42
+ 
+     return-void
+ 
+--- FilteredPreloadAppManager$LoadFilteredPreloadRunnable.original.smali
++++ FilteredPreloadAppManager$LoadFilteredPreloadRunnable.patched.smali
+@@ -112,6 +112,7 @@
+     invoke-interface {v1, p0, v3, v2}, Lvendor/honor/hardware/hwfactoryinterface/V1_1/IHwFactoryInterface;->oeminfo_Read(IILvendor/honor/hardware/hwfactoryinterface/V1_1/IHwFactoryInterface$oeminfo_ReadCallback;)V
+     :try_end_40
+     .catch Landroid/os/RemoteException; {:try_start_2 .. :try_end_40} :catch_41
++    .catch Ljava/util/NoSuchElementException; {:try_start_2 .. :try_end_40} :catch_41
+ 
+     return-void
+ 
